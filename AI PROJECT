@@ -1,0 +1,71 @@
+
+# AI Productivity Toolkit
+
+## Prompt Engineering & AI Productivity
+
+This project demonstrates reusable AI prompting techniques and productivity workflows.
+
+## Objectives
+- Understand zero-shot and few-shot prompting.
+- Use roles, context, instructions, and constraints.
+- Generate structured JSON outputs.
+- Apply AI for summarization, classification, and content generation.
+- Use AI-assisted coding and debugging.
+- Evaluate prompts with reusable testing templates.
+
+## Prompt Engineering Examples
+
+### Zero-Shot Prompt
+```text
+Summarize the following text in five bullet points.
+Keep the summary clear and concise.
+Text: [Insert text]
+```
+
+### Few-Shot Prompt
+```text
+Example:
+Input: I love this product.
+Output: Positive
+
+Input: This product is terrible.
+Output: Negative
+
+Classify:
+Input: The service was excellent.
+Output:
+```
+
+### JSON Output Prompt
+```text
+Return the following information in JSON format:
+{
+  "title": "AI Productivity",
+  "category": "Technology",
+  "summary": "Using AI to improve productivity"
+}
+```
+
+## AI Productivity Workflows
+
+- Email drafting
+- Resume improvement
+- Research assistance
+- Coding assistance
+- Debugging
+- Summarization
+
+## Prompt Evaluation
+
+Prompts can be evaluated based on:
+- Accuracy
+- Relevance
+- Clarity
+- Completeness
+- Output format
+- Consistency
+
+## Conclusion
+
+This toolkit demonstrates practical prompt engineering methods
+and reusable AI workflows for improving productivity.
